@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skills.syvixor.com/api/icons?i=reactjs,typescript,tailwindcss,vite,csharp,dotnet,sqlserver,azure,git,github,githubactions,java,cpp,arduino,raspberrypi&amp;perline=8" width="390" alt="React, TypeScript, Tailwind CSS, Vite, C#, .NET, SQL Server, Azure, Git, GitHub, GitHub Actions, Java, C++, Arduino, and Raspberry Pi">
+  <img src="https://skills.syvixor.com/api/icons?i=reactjs,typescript,tailwindcss,vite,csharp,dotnet,sqlserver,azure,git,github,githubactions,java,python,c,cpp,arduino,raspberrypi&amp;perline=9" width="390" alt="React, TypeScript, Tailwind CSS, Vite, C#, .NET, SQL Server, Azure, Git, GitHub, GitHub Actions, Java, Python, C, C++, Arduino, and Raspberry Pi">
 </p>
 
 ## Featured builds
