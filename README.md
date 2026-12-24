@@ -1,12 +1,5 @@
 <h1 align="center">Muhammed Paşa</h1>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2500&amp;pause=1100&amp;color=C5A5FF&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=38&amp;lines=React+%2B+.NET+applications;A+language+built+in+Java;On-device+vision+for+robots">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2500&amp;pause=1100&amp;color=8250DF&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=38&amp;lines=React+%2B+.NET+applications;A+language+built+in+Java;On-device+vision+for+robots" alt="React and .NET applications, a language built in Java, and on-device vision for robots" width="460" height="38">
-  </picture>
-</p>
-
 <p align="center">I build full-stack apps, write interpreters, and get Raspberry Pis and Arduinos talking to each other.</p>
 
 <p align="center">
