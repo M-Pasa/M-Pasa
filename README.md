@@ -1,34 +1,60 @@
-# Muhammed Paşa
-
-**Full-stack developer** · React · TypeScript · C# · ASP.NET Core · SQL Server
-
-I build web apps for work that passes through multiple hands, from field inspections to live-course enrollment.
-
-[Selected work](#selected-work) · [Beyond the browser](#beyond-the-browser) · [LinkedIn](https://www.linkedin.com/in/muhammed-pasa/)
-
-## Selected work
-
-### Enterprise Task Management System
-
-A worker checks an emergency exit sign, records proof, and submits the task from their phone. The app uses the creator and assignee roles to decide who reviews it next. Managers track overdue work and completion across locations.
+<h1 align="center">Muhammed Paşa</h1>
 
 <p align="center">
-  <a href="https://github.com/M-Pasa/enterprise-tms-showcase#screenshots"><img src="https://raw.githubusercontent.com/M-Pasa/enterprise-tms-showcase/main/docs/screenshots/worker-task-detail.png" width="67%" alt="Desktop task detail with the completed checklist and inspection evidence"></a>
-  <a href="https://github.com/M-Pasa/enterprise-tms-showcase#mobile-worker-view"><img src="https://raw.githubusercontent.com/M-Pasa/enterprise-tms-showcase/main/docs/screenshots/worker-task-mobile.png" width="22%" alt="The same task on mobile, with three completed checks and a submit button"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2500&amp;pause=1100&amp;color=C5A5FF&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=38&amp;lines=React+%2B+.NET+applications;A+language+built+in+Java;On-device+vision+for+robots">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2500&amp;pause=1100&amp;color=8250DF&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=38&amp;lines=React+%2B+.NET+applications;A+language+built+in+Java;On-device+vision+for+robots" alt="React and .NET applications, a language built in Java, and on-device vision for robots" width="460" height="38">
+  </picture>
 </p>
 
-[Project showcase](https://github.com/M-Pasa/enterprise-tms-showcase) · [Approval walkthrough](https://github.com/M-Pasa/enterprise-tms-showcase/blob/main/docs/workflow-walkthrough.md)
+<p align="center">I build full-stack apps, write interpreters, and get Raspberry Pis and Arduinos talking to each other.</p>
 
-### Learnify
+<p align="center">
+  <a href="#featured-builds">Projects</a> · <a href="#off-the-web">Hardware &amp; languages</a> · <a href="https://www.linkedin.com/in/muhammed-pasa/">LinkedIn ↗</a>
+</p>
 
-A learning platform for live sessions and recorded courses. One of the more interesting flows is group enrollment. A student can invite friends, get a group discount, and pick up a course later with their progress saved. Educators get tools to build courses, schedule sessions, and track enrollments.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,cs,dotnet,java,cpp,arduino,raspberrypi&amp;perline=8" width="390" alt="React, TypeScript, C#, .NET, Java, C++, Arduino, and Raspberry Pi">
+</p>
 
-[Project showcase](https://github.com/M-Pasa/Learnify-Platform) · [Architecture](https://github.com/M-Pasa/Learnify-Platform#architecture)
+## Featured builds
 
-## Beyond the browser
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Enterprise TMS</h3>
+      <p><code>React 19</code> <code>ASP.NET Core 10</code> <code>SQL Server</code></p>
+      <p>A task management system for teams working across multiple sites. Workers submit their checklists and evidence, and the app determines who reviews each task from the creator and assignee roles.</p>
+      <p><a href="https://github.com/M-Pasa/enterprise-tms-showcase"><img src="https://img.shields.io/badge/Explore_TMS-9A4B00?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore the TMS showcase"></a></p>
+      <p><a href="https://github.com/M-Pasa/enterprise-tms-showcase/blob/main/docs/workflow-walkthrough.md">Follow an approval from start to finish ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Learnify</h3>
+      <p><code>React 18</code> <code>ASP.NET Core 9</code> <code>Azure</code></p>
+      <p>A platform for live and recorded courses. Students can enroll with friends for a group discount, while instructors build courses, schedule sessions, and track enrollment.</p>
+      <p><a href="https://github.com/M-Pasa/Learnify-Platform"><img src="https://img.shields.io/badge/Explore_Learnify-196B4C?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore the Learnify showcase"></a></p>
+      <p><a href="https://github.com/M-Pasa/Learnify-Platform#architecture">See how the platform fits together ↗</a></p>
+    </td>
+  </tr>
+</table>
 
-| Project | What it does |
-| --- | --- |
-| **[FitLang](https://github.com/M-Pasa/PL_Project)** | A small programming language for strength training and nutrition. Its Java parser, type checker, and interpreter turn a plan into weekly workouts and keep units like kilograms and calories from getting mixed up. |
-| **[AgroAI](https://github.com/AgroAI-Systems/agroai-vlm-based-autonomous-robot)** | A team-built field robot that follows crop rows and classifies plants on-device. It pairs Raspberry Pi vision with an Arduino motion controller. |
-| **[Melody Guessing Game](https://github.com/M-Pasa/Melody-Guessing-Game)** | A two-player hardware game with a C console, Arduino firmware, and physical buzz-in buttons connected through a serial link. |
+## Off the web
+
+- **[FitLang](https://github.com/M-Pasa/PL_Project)** · A programming language for training and nutrition. Its Java interpreter produces weekly plans, and its type checker catches mixups like adding kilograms to calories.
+- **[AgroAI](https://github.com/AgroAI-Systems/agroai-vlm-based-autonomous-robot)** · A team-built robot that follows crop rows and classifies plants on-device, with Raspberry Pi for vision and Arduino for motion.
+- **[Melody Guessing Game](https://github.com/M-Pasa/Melody-Guessing-Game)** · A two-player buzzer game that connects a C console to an Arduino over serial.
+
+<details>
+  <summary><strong>Open a FitLang sample</strong></summary>
+
+Here’s the workout block from the [full sample program](https://github.com/M-Pasa/PL_Project/blob/main/samples/valid_01_full.fl).
+
+```text
+workout "Push Day" {
+    exercise "Bench Press"    { sets: 4, reps: 6, weight: 80 kg }
+    exercise "Overhead Press" { sets: 3, reps: 8, weight: 50 kg }
+    progress weight 2.5 kg/week
+}
+```
+
+</details>
