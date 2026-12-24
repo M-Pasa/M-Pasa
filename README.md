@@ -1,46 +1,17 @@
-<h1 align="center">Muhammed Paşa</h1>
+# Muhammed Paşa
 
-<p align="center">I build full-stack apps, write interpreters, and get Raspberry Pis and Arduinos talking to each other.</p>
+I build web apps with React and ASP.NET Core. Away from the browser, I write interpreters and connect Raspberry Pis to Arduinos.
 
-<p align="center">
-  <a href="#featured-builds">Projects</a> · <a href="#off-the-web">Hardware &amp; languages</a> · <a href="https://www.linkedin.com/in/muhammed-pasa/">LinkedIn ↗</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/muhammed-pasa/) · [All repositories](https://github.com/M-Pasa?tab=repositories)
 
-<p align="center">
-  <img src="https://skills.syvixor.com/api/icons?i=reactjs,typescript,tailwindcss,vite,csharp,dotnet,sqlserver,azure,git,github,githubactions,java,python,c,cpp,arduino,raspberrypi&amp;perline=9" width="390" alt="React, TypeScript, Tailwind CSS, Vite, C#, .NET, SQL Server, Azure, Git, GitHub, GitHub Actions, Java, Python, C, C++, Arduino, and Raspberry Pi">
-</p>
+## Selected work
 
-## Featured builds
+### [FitLang](https://github.com/M-Pasa/PL_Project)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Enterprise TMS</h3>
-      <p><code>React 19</code> <code>ASP.NET Core 10</code> <code>SQL Server</code></p>
-      <p>A task management system for teams working across multiple sites. Workers submit their checklists and evidence, and the app determines who reviews each task from the creator and assignee roles.</p>
-      <p><a href="https://github.com/M-Pasa/enterprise-tms-showcase"><img src="https://img.shields.io/badge/Explore_TMS-9A4B00?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore the TMS showcase"></a></p>
-      <p><a href="https://github.com/M-Pasa/enterprise-tms-showcase/blob/main/docs/workflow-walkthrough.md">Follow an approval from start to finish ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Learnify</h3>
-      <p><code>React 18</code> <code>ASP.NET Core 9</code> <code>Azure</code></p>
-      <p>A platform for live and recorded courses. Students can enroll with friends for a group discount, while instructors build courses, schedule sessions, and track enrollment.</p>
-      <p><a href="https://github.com/M-Pasa/Learnify-Platform"><img src="https://img.shields.io/badge/Explore_Learnify-196B4C?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore the Learnify showcase"></a></p>
-      <p><a href="https://github.com/M-Pasa/Learnify-Platform#architecture">See how the platform fits together ↗</a></p>
-    </td>
-  </tr>
-</table>
-
-## Off the web
-
-- **[FitLang](https://github.com/M-Pasa/PL_Project)** · A programming language for training and nutrition. Its Java interpreter produces weekly plans, and its type checker catches mixups like adding kilograms to calories.
-- **[AgroAI](https://github.com/AgroAI-Systems/agroai-vlm-based-autonomous-robot)** · A team-built robot that follows crop rows and classifies plants on-device, with Raspberry Pi for vision and Arduino for motion.
-- **[Melody Guessing Game](https://github.com/M-Pasa/Melody-Guessing-Game)** · A two-player buzzer game that connects a C console to an Arduino over serial.
+I wrote a language for planning workouts and meals. Its type checker lets you add grams to kilograms, but catches `kg + kcal` before the Java interpreter runs.
 
 <details>
-  <summary><strong>Open a FitLang sample</strong></summary>
-
-Here’s the workout block from the [full sample program](https://github.com/M-Pasa/PL_Project/blob/main/samples/valid_01_full.fl).
+<summary>See a workout in FitLang</summary>
 
 ```text
 workout "Push Day" {
@@ -50,4 +21,26 @@ workout "Push Day" {
 }
 ```
 
+[Read the full program](https://github.com/M-Pasa/PL_Project/blob/main/samples/valid_01_full.fl)
+
 </details>
+
+### [Enterprise TMS](https://github.com/M-Pasa/enterprise-tms-showcase)
+
+A task management system for teams across multiple sites. When a worker submits inspection photos, the ASP.NET Core API picks the next reviewer based on the task’s status and the roles of its creator and assignee.
+
+[Follow an exit sign inspection through approval](https://github.com/M-Pasa/enterprise-tms-showcase/blob/main/docs/workflow-walkthrough.md)
+
+### [AgroAI](https://github.com/AgroAI-Systems/agroai-vlm-based-autonomous-robot)
+
+Our team built a robot that stops at each plant in a row. A Raspberry Pi classifies the plant locally while an Arduino controls the robot’s movement.
+
+### [Learnify](https://github.com/M-Pasa/Learnify-Platform)
+
+A course platform where students can invite friends to enroll together at a discount. Instructors schedule live classes, publish recordings, and track enrollment.
+
+[Explore the platform architecture](https://github.com/M-Pasa/Learnify-Platform#architecture)
+
+### [Melody Guessing Game](https://github.com/M-Pasa/Melody-Guessing-Game)
+
+Two players use buttons to identify a tune played on a buzzer. A console written in C runs the game and talks to an Arduino over a serial connection.
