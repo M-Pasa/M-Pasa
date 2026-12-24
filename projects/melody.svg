@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="234" viewBox="0 0 480 234">
+<title>Melody Guessing Game</title>
+<defs>
+<radialGradient id="glow" cx="0" cy="0" r="1"><stop stop-color="#ffa673" stop-opacity=".16"/><stop offset="1" stop-color="#ffa673" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.4" fill="#ffa673" opacity=".32"/></pattern>
+</defs>
+<rect x="1" y="1" width="478" height="232" rx="20" fill="#111720"/>
+<rect x="1" y="1" width="478" height="232" rx="20" fill="url(#glow)" stroke="#ffa673" stroke-opacity=".42" stroke-width="2"/>
+<path d="M110 15h264l-50 53H110z" fill="url(#dots)"/>
+<g stroke="#ffa673" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(29 22)"><path d="M2 17v8m7-15v21m7-28v35m8-25v15m7-21v26m7-16v7"/></g>
+<path d="M425 53l22-22m-20 0h20v20"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="104" fill="#f6f8fa" font-size="32" font-weight="bold" letter-spacing="-.8">Melody Guessing Game</text>
+<g fill="#c2cbd7" font-size="22"><text x="29" y="139">Two players listen to a buzzer and</text><text x="29" y="167">pick the tune using buttons.</text></g>
+<text x="29" y="209" fill="#ffa673" font-size="19" font-weight="bold">C   /   Arduino   /   Serial</text>
+</g></svg>

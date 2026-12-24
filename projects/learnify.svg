@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="234" viewBox="0 0 480 234">
+<title>Learnify</title>
+<defs>
+<radialGradient id="glow" cx="0" cy="0" r="1"><stop stop-color="#b699ff" stop-opacity=".16"/><stop offset="1" stop-color="#b699ff" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.4" fill="#b699ff" opacity=".32"/></pattern>
+</defs>
+<rect x="1" y="1" width="478" height="232" rx="20" fill="#111720"/>
+<rect x="1" y="1" width="478" height="232" rx="20" fill="url(#glow)" stroke="#b699ff" stroke-opacity=".42" stroke-width="2"/>
+<path d="M110 15h264l-50 53H110z" fill="url(#dots)"/>
+<g stroke="#b699ff" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(29 22)"><path d="m0 14 20-10 20 10-20 10zM7 18v11q13 10 26 0V18M39 15v13"/></g>
+<path d="M425 53l22-22m-20 0h20v20"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="104" fill="#f6f8fa" font-size="32" font-weight="bold" letter-spacing="-.8">Learnify</text>
+<g fill="#c2cbd7" font-size="22"><text x="29" y="139">Take live or recorded courses with</text><text x="29" y="167">friends and get a group discount.</text></g>
+<text x="29" y="209" fill="#b699ff" font-size="19" font-weight="bold">TypeScript   /   .NET   /   Azure</text>
+</g></svg>
